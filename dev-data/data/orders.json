@@ -1,0 +1,326 @@
+[
+  {
+    "customer": "68677e693371d678c49c5b0a",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5abe",
+        "quantity": 1,
+        "priceAtPurchase": 4200
+      }
+    ],
+    "shippingAddress": {
+      "street": "96 Test Street",
+      "city": "Kandy",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Delivered",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-16T14:00:00.000Z" },
+      { "status": "Delivered", "changedAt": "2025-06-16T14:03:21.519Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 686,
+    "createdAt": "2025-06-16T14:03:21.519627"
+  },
+  {
+    "customer": "68677e693371d678c49c5b07",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ac1",
+        "quantity": 5,
+        "priceAtPurchase": 3400
+      },
+      {
+        "product": "68677e653371d678c49c5ac2",
+        "quantity": 2,
+        "priceAtPurchase": 9000
+      },
+      {
+        "product": "68677e653371d678c49c5ac3",
+        "quantity": 2,
+        "priceAtPurchase": 3000
+      }
+    ],
+    "shippingAddress": {
+      "street": "52 Test Street",
+      "city": "Kandy",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Failed",
+    "orderStatus": "Processing",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-28T14:00:00.000Z" },
+      { "status": "Processing", "changedAt": "2025-06-28T14:03:21.519Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 914,
+    "createdAt": "2025-06-28T14:03:21.519670"
+  },
+  {
+    "customer": "68677e693371d678c49c5b2f",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ac4",
+        "quantity": 2,
+        "priceAtPurchase": 6400
+      }
+    ],
+    "shippingAddress": {
+      "street": "12 Lake Road",
+      "city": "Colombo",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Delivered",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-24T10:00:00.000Z" },
+      { "status": "Delivered", "changedAt": "2025-06-24T10:22:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 1000,
+    "createdAt": "2025-06-24T10:22:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b31",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ac0",
+        "quantity": 1,
+        "priceAtPurchase": 7000
+      },
+      {
+        "product": "68677e653371d678c49c5ac6",
+        "quantity": 2,
+        "priceAtPurchase": 2100
+      }
+    ],
+    "shippingAddress": {
+      "street": "45 Palm Grove",
+      "city": "Kandy",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Pending",
+    "orderStatus": "Processing",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-07-01T16:00:00.000Z" },
+      { "status": "Processing", "changedAt": "2025-07-01T16:50:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 0,
+    "createdAt": "2025-07-01T16:50:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b3c",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ac6",
+        "quantity": 3,
+        "priceAtPurchase": 2100
+      }
+    ],
+    "shippingAddress": {
+      "street": "88 Lotus Lane",
+      "city": "Galle",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Shipped",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-29T07:00:00.000Z" },
+      { "status": "Shipped", "changedAt": "2025-06-29T08:10:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 1100,
+    "createdAt": "2025-06-29T08:10:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b42",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5abf",
+        "quantity": 1,
+        "priceAtPurchase": 47000
+      },
+      {
+        "product": "68677e653371d678c49c5ac8",
+        "quantity": 2,
+        "priceAtPurchase": 11000
+      }
+    ],
+    "shippingAddress": { "street": "14 Sunset Blvd", "city": "Negombo" },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Delivered",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-22T10:00:00.000Z" },
+      { "status": "Delivered", "changedAt": "2025-06-22T11:45:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 0,
+    "createdAt": "2025-06-22T11:45:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b42",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ac8",
+        "quantity": 1,
+        "priceAtPurchase": 11000
+      }
+    ],
+    "shippingAddress": {
+      "street": "99 Hilltop",
+      "city": "Kandy",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Delivered",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-18T13:00:00.000Z" },
+      { "status": "Delivered", "changedAt": "2025-06-18T13:20:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 1000,
+    "createdAt": "2025-06-18T13:20:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b42",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ac9",
+        "quantity": 4,
+        "priceAtPurchase": 17500
+      },
+      {
+        "product": "68677e653371d678c49c5aca",
+        "quantity": 1,
+        "priceAtPurchase": 20000
+      }
+    ],
+    "shippingAddress": {
+      "street": "222 River Rd",
+      "city": "Colombo",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Pending",
+    "orderStatus": "Pending",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-25T17:00:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 1000,
+    "createdAt": "2025-06-25T17:00:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b45",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5acb",
+        "quantity": 2,
+        "priceAtPurchase": 2300
+      }
+    ],
+    "shippingAddress": {
+      "street": "11 Sapphire Ave",
+      "city": "Matara",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Shipped",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-30T10:00:00.000Z" },
+      { "status": "Shipped", "changedAt": "2025-06-30T12:30:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 2000,
+    "createdAt": "2025-06-30T12:30:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b45",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5acc",
+        "quantity": 1,
+        "priceAtPurchase": 2900
+      },
+      {
+        "product": "68677e653371d678c49c5acd",
+        "quantity": 1,
+        "priceAtPurchase": 5200
+      }
+    ],
+    "shippingAddress": {
+      "street": "17 Orchid Way",
+      "city": "Gampaha",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Processing",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-07-03T13:00:00.000Z" },
+      { "status": "Processing", "changedAt": "2025-07-03T14:00:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 1000,
+    "createdAt": "2025-07-03T14:00:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b45",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ace",
+        "quantity": 1,
+        "priceAtPurchase": 1100
+      }
+    ],
+    "shippingAddress": {
+      "street": "73 Harbor View",
+      "city": "Colombo",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Pending",
+    "orderStatus": "Pending",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-06-26T15:15:00.000Z" }
+    ],
+    "isCancelled": true,
+    "shippingFee": 0,
+    "createdAt": "2025-06-26T15:15:00.000Z"
+  },
+  {
+    "customer": "68677e693371d678c49c5b45",
+    "orderItems": [
+      {
+        "product": "68677e653371d678c49c5ace",
+        "quantity": 1,
+        "priceAtPurchase": 1400
+      }
+    ],
+    "shippingAddress": {
+      "street": "8 Sunflower Circle",
+      "city": "Jaffna",
+      "mobileNumber": "0711770982"
+    },
+    "paymentMethod": "Card",
+    "paymentStatus": "Paid",
+    "orderStatus": "Delivered",
+    "orderStatusHistory": [
+      { "status": "Pending", "changedAt": "2025-07-02T10:00:00.000Z" },
+      { "status": "Delivered", "changedAt": "2025-07-02T10:45:00.000Z" }
+    ],
+    "isCancelled": false,
+    "shippingFee": 0,
+    "createdAt": "2025-07-02T10:45:00.000Z"
+  }
+]

@@ -1,0 +1,43 @@
+//-https://github.com/leemunroe/responsive-html-email-template
+//- https://html2pug.vercel.app/
+//- extends baseEmail
+
+//- block content
+//-   p Hi #{firstName},
+//-   p Please Verify your email!
+//-   p #{url}
+//-   p Thanks for joining us!
+//-   p - The I Pro Mart Team
+
+extends baseEmail
+
+block content
+  //- Hidden preview
+  span.preheader Confirm your I Pro Mart email address with the code below
+
+  //- Logo (optional, or use your own absolute path)
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-bottom: 20px')
+    tr
+      td(align='center')
+        img(src='https://res.cloudinary.com/dgmayiuly/image/upload/v1758758783/Untitled-design-61_vbede2.png', alt='I Pro Mart Logo', width='120', style='border-radius: 12px;')
+
+  h1(style='color: #2563eb; font-weight: 600;') Email Verification
+
+  p(style='font-size: 16px; color: #71717a;')
+    | Hi 
+    span(style='color: #2563eb; font-weight: 500') #{firstName}
+    |, thanks for signing up!
+
+  p(style='font-size: 15px; color: #71717a; margin-bottom: 24px;')
+    | Use the following code to verify your email address. It expires in 10 minutes:
+
+  //- CODE BLOCK
+  p(style='font-size: 32px;letter-spacing: 6px;font-weight: bold;text-align: center;color: #e11d48;background-color: #1c1c1f;padding: 20px 0;border-radius: 12px;margin: 0 auto 30px auto;max-width: 300px;box-shadow: 0 0 0 1px #3f3f46;') #{url}
+
+  p(style='font-size: 15px; color: #a1a1aa;')
+    | If you didn't create this account, you can safely ignore this message.
+
+  hr
+
+  p(style='font-size: 13px; color: #71717a;')
+    | - I Pro Mart Team

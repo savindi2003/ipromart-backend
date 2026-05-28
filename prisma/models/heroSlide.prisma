@@ -1,0 +1,8 @@
+model HeroSlide {
+  id        String   @id @default(uuid()) @db.Uuid
+  title     String
+  image     String
+  order     Int      @unique
+  link      String   @default("")
+  createdAt DateTime @default(now())
+}

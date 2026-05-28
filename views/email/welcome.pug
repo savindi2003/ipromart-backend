@@ -1,0 +1,40 @@
+//-https://github.com/leemunroe/responsive-html-email-template
+//- https://html2pug.vercel.app/
+
+
+extends baseEmail
+
+block content
+  //- Optional: Hidden preview text
+  span.preheader Welcome to I Pro Mart - Your Trusted Tech Partner
+
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-bottom: 20px')
+    tr
+      td(align='center')
+        img(src='https://res.cloudinary.com/dgmayiuly/image/upload/v1758758783/Untitled-design-61_vbede2.png', alt='I Pro Mart Logo', width='120', style='border-radius: 12px;')
+
+  h1(style='color: #2563eb; font-weight: 600;') Welcome, #{firstName}!
+
+  p(style='font-size: 16px; color: #71717a;')
+    | Thank you for joining 
+    span(style='color: #2563eb; font-weight: 500;') I Pro Mart
+    | - your go-to shop for top-tier tech, trusted upgrades, and reliable repairs.
+
+  p(style='font-size: 15px; color: #a1a1aa;')
+    | Set up your account by uploading a photo or completing your profile.
+
+  table.btn.btn-primary(role='presentation', border='0', cellpadding='0', cellspacing='0', style='margin-top: 24px; margin-bottom: 30px;')
+    tr
+      td(align='center')
+        a(href=`${url}`,target='_blank',style='background-color: #2563eb;color: #ffffff;padding: 12px 30px;font-size: 16px;font-weight: 600;font-family: Inter, sans-serif;border-radius: 10px;text-decoration: none; display: inline-block;')
+          | Upload Your Photo
+
+  p(style='font-size: 15px; color: #a1a1aa; margin-top: 20px;')
+    | We're thrilled to have you onboard. If you ever need help, we're just a click away.
+
+  hr
+
+  p(style='font-size: 13px; color: #71717a;')
+    | See you soon,
+    br
+    | - I Pro Mart Team

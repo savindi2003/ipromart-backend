@@ -1,0 +1,90 @@
+[
+  {
+    "name": "mice",
+    "subcategories": [{ "name": "wireless" }]
+  },
+  {
+    "name": "monitors",
+    "subcategories": [{ "name": "gaming" }]
+  },
+  {
+    "name": "health-tech",
+    "subcategories": [{ "name": "smart-scales" }]
+  },
+  {
+    "name": "computer-accessories",
+    "subcategories": [{ "name": "usb-hubs" }]
+  },
+  {
+    "name": "headphones",
+    "subcategories": [{ "name": "earbuds" }]
+  },
+  {
+    "name": "laptops",
+    "subcategories": [{ "name": "cooling-stands" }]
+  },
+  {
+    "name": "smart-wearables",
+    "subcategories": [{ "name": "fitness-trackers" }]
+  },
+  {
+    "name": "gaming-accessories",
+    "subcategories": [{ "name": "controllers" }]
+  },
+  {
+    "name": "health-tech",
+    "subcategories": [{ "name": "smart-lighting" }]
+  },
+  {
+    "name": "gaming-accessories",
+    "subcategories": [{ "name": "speakers" }]
+  },
+  {
+    "name": "keyboards",
+    "subcategories": [{ "name": "mechanical" }]
+  },
+  {
+    "name": "projectors",
+    "subcategories": [{ "name": "mini" }]
+  },
+  {
+    "name": "furniture",
+    "subcategories": [{ "name": "chairs" }]
+  },
+  {
+    "name": "cooling",
+    "subcategories": [{ "name": "fans" }]
+  },
+  {
+    "name": "smart-home",
+    "subcategories": [{ "name": "plugs" }]
+  },
+  {
+    "name": "computer-accessories",
+    "subcategories": [{ "name": "webcams" }]
+  },
+  {
+    "name": "stands",
+    "subcategories": [{ "name": "phone-stands" }]
+  },
+  {
+    "name": "lighting",
+    "subcategories": [{ "name": "desk-lamps" }]
+  },
+  {
+    "name": "mice",
+    "subcategories": [{ "name": "mousepads" }]
+  },
+  {
+    "name": "charging",
+    "subcategories": [{ "name": "wireless-chargers" }]
+  },
+  {
+    "name": "smart-wearables",
+    "subcategories": [{ "name": "smartwatches" }]
+  },
+  {
+    "name": "computer-accessories",
+    "subcategories": [{ "name": "microphones" }]
+  }
+]

@@ -1,0 +1,40 @@
+model Product {
+  id String @id @default(uuid()) @db.Uuid
+
+  createdAt DateTime @default(now())
+
+  name String @unique
+  slug String @default("")
+
+  isUsed Boolean
+
+  price         Float
+  priceDiscount Float?
+  finalPrice    Float  @default(0)
+
+  description String
+
+  imageCover String
+  images     String[] @default([])
+
+  category String   @db.Uuid
+  Category Category @relation(fields: [category], references: [id])
+
+  subcategory String      @db.Uuid
+  Subcategory Subcategory @relation(fields: [subcategory], references: [id])
+
+  warranty Int?
+  features String[]
+
+  availability Int
+
+  clicks      Int @default(0)
+  ordersCount Int @default(0)
+  unitsSold   Int @default(0)
+
+  cartItems   CartItem[]
+  orderItems  OrderItem[]
+  couponLinks CouponLink[]
+
+  @@index([finalPrice])
+}

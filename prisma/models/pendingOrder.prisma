@@ -1,0 +1,32 @@
+model PendingOrder {
+  id String @id @default(uuid()) @db.Uuid
+
+  orderId String @unique
+
+  // optional like Mongoose (customer isn't required)
+  customer String?   @db.Uuid
+  Customer Customer? @relation(fields: [customer], references: [id], onDelete: SetNull)
+
+  type PendingOrderType
+
+  // Mongoose uses Array/Object (Mixed) -> Json keeps it simple
+  cart       Json?
+  singleItem Json?
+
+  shippingAddress Json?
+
+  subtotalAmount Float   @default(0)
+  discountAmount Float   @default(0)
+  couponCode     String?
+
+  pointsRedeemed       Int   @default(0)
+  pointsDiscountAmount Float @default(0)
+
+  total             Float?
+  shippingFee       Float?
+  includingShipping Boolean?
+
+  createdAt DateTime @default(now())
+
+  @@index([customer, createdAt])
+}

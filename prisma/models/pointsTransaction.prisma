@@ -1,0 +1,27 @@
+model PointsTransaction {
+  id String @id @default(uuid()) @db.Uuid
+
+  customer String   @db.Uuid
+  Customer Customer @relation(fields: [customer], references: [id], onDelete: Cascade)
+
+  // matches Order.orderId like "ORDER_170..."
+  orderCode String?
+
+  type   PointsTransactionType
+  status PointsTransactionStatus @default(Pending)
+
+  // always store as positive number; use type to interpret (+/-)
+  points Int
+
+  note String?
+
+  createdAt   DateTime @default(now())
+  activatedAt DateTime?
+  cancelledAt DateTime?
+
+  expiresAt DateTime?
+
+  @@index([customer, createdAt])
+  @@index([orderCode])
+  @@index([status])
+}

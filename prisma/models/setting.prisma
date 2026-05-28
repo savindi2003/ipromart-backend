@@ -1,0 +1,13 @@
+model Setting {
+  id          String @id @default("singleton")
+  shippingFee Int    @default(0)
+
+  // Points system (V1 defaults)
+  pointsEnabled          Boolean @default(true)
+  pointsEarnUnit         Int     @default(100) // spend Rs.100
+  pointsEarnPoints       Int     @default(1)   // earn 1 point
+  pointsValueRs          Int     @default(1)   // 1 point = Rs.1
+  pointsRedeemCapPercent Int     @default(20)  // max 20% of subtotal
+  pointsAllowWithCoupon  Boolean @default(false)
+  pointsMinRedeemPoints  Int     @default(0)
+}

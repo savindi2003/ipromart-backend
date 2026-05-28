@@ -1,0 +1,38 @@
+model Customer {
+  id String @id @default(uuid()) @db.Uuid
+
+  firstName String
+  lastName  String
+
+  // Mongoose: email is optional but unique if provided
+  email String? @unique
+
+  shippingAddresses ShippingAddress[]
+
+  photo String @default("/default-user.png")
+
+  password String
+
+  emailVerified Boolean @default(false)
+
+  passwordChangedAt    DateTime?
+  passwordResetToken   String?
+  passwordResetExpires DateTime?
+
+  emailVerificationCode    String?
+  emailVerificationExpires DateTime?
+
+  active Boolean @default(true)
+
+  pointsBalance  Int @default(0)
+  pointsPending  Int @default(0)
+  pointsReserved Int @default(0)
+
+  // Relations (optional, but helpful)
+  Cart           Cart?
+  orders         Order[]
+  pendingOrders  PendingOrder[]
+  repairRequests RepairRequest[]
+  repairJobs     RepairJob[]
+  pointsTransactions PointsTransaction[]
+}

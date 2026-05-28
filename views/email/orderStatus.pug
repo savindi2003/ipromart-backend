@@ -1,0 +1,84 @@
+extends baseEmail
+
+block content
+  //- Hidden preview text for email clients
+  span.preheader Your order status has been updated - I Pro Mart
+
+  //- Logo
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-bottom: 20px')
+    tr
+      td(align='center')
+        img(
+          src='https://res.cloudinary.com/dgmayiuly/image/upload/v1758758783/Untitled-design-61_vbede2.png',
+          alt='I Pro Mart Logo',
+          width='120',
+          style='border-radius: 12px;'
+        )
+
+  //- Greeting
+  h1(style='color: #2563eb; font-weight: 700;') Hello, #{firstName}! 👋
+
+  //- Message
+  p(style='font-size: 16px; color: #a1a1aa;')
+    | Your order 
+    span(style='color: #2563eb; font-weight: 600') ##{url.orderId}
+    | has been updated.
+
+  //- Order Status
+  h2(style='font-size: 17px; color: #f87171; font-weight: 600; margin-top: 24px;') 🛒 Current Order Status:
+
+  p(style='font-size: 16px; margin: 12px 0;')
+    span(
+      style=`background-color: ${
+        url.orderStatus === 'Delivered'
+          ? '#15803d'
+          : url.orderStatus === 'Processing'
+          ? '#a16207'
+          : url.orderStatus === 'Shipped'
+          ? '#1e40af'
+          : url.orderStatus === 'Cancelled'
+          ? '#3f3f46'
+          : '#334155'
+      }; color: #ffffff; padding: 6px 14px; border-radius: 9999px; display: inline-block; font-weight: 600;`
+    ) #{url.orderStatus}
+
+  //- Order Items
+  h2(style='font-size: 17px; color: #a1a1aa; font-weight: 600; margin-top: 30px;') 📦 Items in Your Order
+
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-top: 12px; margin-bottom: 24px; font-size: 14px; color: #a1a1aa;')
+    thead
+      tr
+        th(align='left', style='padding-bottom: 6px;') Product
+        th(align='center', style='padding-bottom: 6px;') Qty
+        th(align='right', style='padding-bottom: 6px;') Price
+    tbody
+      each item in url.orderItems
+        tr
+          td #{item.product.name}
+          td(align='center') #{item.quantity}
+          td(align='right') Rs. #{item.priceAtPurchase.toFixed(2)}
+
+  //- Total
+  h2(style='font-size: 17px; color: #a1a1aa; font-weight: 600; margin-top: 20px;') 🧾 Order Total
+
+  p(style='font-size: 15px; color: #facc15; font-weight: 700;')
+    | Rs. #{url.totalAmount.toFixed(2)}
+
+  //- Shipping Info
+  h2(style='font-size: 17px; color: #a1a1aa; font-weight: 600; margin-top: 20px;') 🚚 Shipping Details
+
+  p(style='font-size: 15px; color: #a1a1aa;')
+    | #{url.shippingAddress.street}, #{url.shippingAddress.city}
+    br
+    | 📞 #{url.shippingAddress.mobileNumber}
+
+  //- Footer Message
+  p(style='font-size: 14px; color: #a1a1aa; margin-top: 24px;')
+    | You’ll get more updates as your order moves through delivery. Thank you for trusting us!
+
+  hr
+
+  p(style='font-size: 13px; color: #71717a;')
+    | With care,
+    br
+    | – I Pro Mart Team

@@ -1,0 +1,366 @@
+[
+  {
+    "name": "RGB Wireless Mouse",
+    "price": 4200,
+    "description": "Precision sensor with customizable lighting",
+    "category": "68d89954d3e14fd93123b117",
+    "priceDiscount": 300,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample1.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 12,
+    "features": ["Ergonomic Design", "Rechargeable Battery", "Eco-friendly"],
+
+    "availability": 0,
+    "isUsed": true
+  },
+  {
+    "name": "Curved Gaming Monitor",
+    "price": 48500,
+    "description": "144Hz refresh rate for seamless visuals",
+    "category": "68d89954d3e14fd93123b119",
+    "priceDiscount": 1500,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 36,
+    "features": ["LED Display", "Energy Efficient", "Smart Sensor"],
+    "availability": 0,
+    "isUsed": true
+  },
+  {
+    "name": "Bluetooth Smart Scale",
+    "price": 7600,
+    "description": "Measures BMI, fat %, and syncs with phone",
+    "category": "68d89954d3e14fd93123b11b",
+    "priceDiscount": 600,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 18,
+    "features": ["Smart Sensor", "Eco-friendly", "Fast Charging"],
+    "availability": 5,
+    "isUsed": false
+  },
+  {
+    "name": "Slim USB-C Hub",
+    "price": 3800,
+    "description": "Expand laptop ports with HDMI and SD reader",
+    "category": "68d89954d3e14fd93123b11d",
+    "priceDiscount": 400,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [],
+    "warranty": 24,
+    "features": ["Compact Design", "Energy Efficient", "Ergonomic Design"],
+    "availability": 9,
+    "isUsed": true
+  },
+  {
+    "name": "Noise Reduction Earbuds",
+    "price": 9800,
+    "description": "Clear sound and long battery life",
+    "category": "68d89954d3e14fd93123b11f",
+    "priceDiscount": 800,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample1.webp"
+    ],
+    "warranty": 18,
+    "features": ["Rechargeable Battery", "Fast Charging", "Water Resistant"],
+    "availability": 10,
+    "isUsed": false
+  },
+  {
+    "name": "Laptop Cooling Stand",
+    "price": 3200,
+    "description": "Adjustable height and dual cooling fans",
+    "category": "68d89954d3e14fd93123b121",
+    "priceDiscount": 200,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 12,
+    "features": ["Ergonomic Design", "Energy Efficient"],
+    "availability": 12,
+    "isUsed": false
+  },
+  {
+    "name": "Fitness Tracker Band V2",
+    "price": 6900,
+    "description": "Track steps, heart rate, and sleep quality",
+    "category": "68d89954d3e14fd93123b123",
+    "priceDiscount": 500,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 24,
+    "features": ["Smart Sensor", "Water Resistant", "Rechargeable Battery"],
+    "availability": 20,
+    "isUsed": false
+  },
+  {
+    "name": "Gaming Controller X-Pro",
+    "price": 9500,
+    "description": "Wireless controller for console and PC",
+    "category": "68d89954d3e14fd93123b125",
+    "priceDiscount": 600,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 18,
+    "features": ["Ergonomic Design", "Rechargeable Battery", "Compact Design"],
+    "availability": 40,
+    "isUsed": true
+  },
+  {
+    "name": "Smart Light Bulb Duo",
+    "price": 2400,
+    "description": "Voice-controlled RGB LED bulbs",
+    "category": "68d89954d3e14fd93123b127",
+    "priceDiscount": 300,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 12,
+    "features": ["LED Display", "Smart Sensor", "Energy Efficient"],
+    "availability": 5,
+    "isUsed": false
+  },
+  {
+    "name": "Portable Wireless Speaker",
+    "price": 5800,
+    "description": "Loud bass and 10-hour playtime",
+    "category": "68d89954d3e14fd93123b129",
+    "priceDiscount": 400,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/sample2.webp"
+    ],
+    "warranty": 24,
+    "features": ["Rechargeable Battery", "Water Resistant", "LED Display"],
+    "availability": 30,
+    "isUsed": false
+  },
+  {
+    "name": "Mechanical Keyboard Pro",
+    "price": 12500,
+    "description": "Backlit keys and custom switches",
+    "category": "68d89954d3e14fd93123b12b",
+    "priceDiscount": 1500,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 24,
+    "features": ["Ergonomic Design", "LED Display", "Rechargeable Battery"],
+    "availability": 10,
+    "isUsed": false
+  },
+  {
+    "name": "Mini Projector HD",
+    "price": 18500,
+    "description": "Compact projector with HDMI support",
+    "category": "68d89954d3e14fd93123b12d",
+    "priceDiscount": 1000,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 18,
+    "features": ["Energy Efficient", "Compact Design", "LED Display"],
+    "availability": 0,
+    "isUsed": true
+  },
+  {
+    "name": "Ergonomic Office Chair",
+    "price": 23000,
+    "description": "Lumbar support with adjustable height",
+    "category": "68d89954d3e14fd93123b12f",
+    "priceDiscount": 3000,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 36,
+    "features": ["Ergonomic Design", "Eco-friendly"],
+    "availability": 0,
+    "isUsed": true
+  },
+  {
+    "name": "USB Rechargeable Fan",
+    "price": 2600,
+    "description": "Portable fan with 3 speed modes",
+    "category": "68d89954d3e14fd93123b131",
+    "priceDiscount": 300,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [],
+    "warranty": 12,
+    "features": ["Rechargeable Battery", "Energy Efficient", "Compact Design"],
+    "availability": 0,
+    "isUsed": true
+  },
+  {
+    "name": "Smart Plug Wi-Fi",
+    "price": 3200,
+    "description": "Control appliances from your phone",
+    "category": "68d89954d3e14fd93123b11d",
+    "priceDiscount": 200,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [],
+    "warranty": 18,
+    "features": ["Smart Sensor", "Energy Efficient", "Eco-friendly"],
+    "availability": 20,
+    "isUsed": true
+  },
+  {
+    "name": "Webcam 1080p HD",
+    "price": 5800,
+    "description": "Clear image and built-in microphone",
+    "category": "68d89954d3e14fd93123b135",
+    "priceDiscount": 400,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 12,
+    "features": ["LED Display", "Ergonomic Design"],
+    "availability": 1,
+    "isUsed": false
+  },
+  {
+    "name": "Adjustable Phone Stand",
+    "price": 1500,
+    "description": "Compatible with most smartphones",
+    "category": "68d89954d3e14fd93123b137",
+    "priceDiscount": 100,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 6,
+    "features": ["Compact Design", "Ergonomic Design", "Eco-friendly"],
+    "availability": 1,
+    "isUsed": false
+  },
+  {
+    "name": "USB Desk Lamp",
+    "price": 2800,
+    "description": "Touch-sensitive controls with brightness adjustment",
+    "category": "68d89954d3e14fd93123b139",
+    "priceDiscount": 300,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 12,
+    "features": ["LED Display", "Energy Efficient", "Rechargeable Battery"],
+    "availability": 1,
+    "isUsed": false
+  },
+  {
+    "name": "Gaming Mousepad XL",
+    "price": 2200,
+    "description": "Non-slip and water resistant",
+    "category": "68d89954d3e14fd93123b13b",
+    "priceDiscount": 200,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 12,
+    "features": ["Ergonomic Design", "Eco-friendly"],
+    "availability": 30,
+    "isUsed": false
+  },
+  {
+    "name": "Wireless Charging Pad",
+    "price": 3400,
+    "description": "Fast charging support for phones",
+    "category": "68d89954d3e14fd93123b13d",
+    "priceDiscount": 300,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 24,
+    "features": ["Fast Charging", "Energy Efficient", "Compact Design"],
+    "availability": 10,
+    "isUsed": true
+  },
+  {
+    "name": "Smartwatch Neo",
+    "price": 15800,
+    "description": "Fitness, notifications, and GPS tracking",
+    "category": "68d89954d3e14fd93123b13f",
+    "priceDiscount": 1200,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 24,
+    "features": ["Smart Sensor", "Water Resistant", "LED Display"],
+    "availability": 50,
+    "isUsed": false
+  },
+  {
+    "name": "Streaming Microphone",
+    "price": 7800,
+    "description": "Professional sound quality for creators",
+    "category": "68d89954d3e14fd93123b141",
+    "priceDiscount": 800,
+    "imageCover": "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+    "images": [
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp",
+      "https://res.cloudinary.com/dgmayiuly/image/upload/v1749654569/neurotech/products/product_cover_images/d9ems3oah75dbdnay9y7.webp"
+    ],
+    "warranty": 24,
+    "features": ["Rechargeable Battery", "Smart Sensor", "Eco-friendly"],
+    "availability": 60,
+    "isUsed": false
+  }
+]

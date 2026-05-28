@@ -1,0 +1,10 @@
+model Coupon {
+  id             String       @id @default(uuid()) @db.Uuid
+  code           String       @unique
+  minSubtotal    Float        @default(0)
+  discountAmount Float
+  isActive       Boolean      @default(true)
+  expiresAt      DateTime?
+  createdAt      DateTime     @default(now())
+  couponLinks    CouponLink[]
+}

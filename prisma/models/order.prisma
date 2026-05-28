@@ -1,0 +1,67 @@
+model Order {
+  id String @id @default(uuid()) @db.Uuid
+
+  customer String   @db.Uuid
+  Customer Customer @relation(fields: [customer], references: [id])
+
+  orderId String @unique
+
+  orderItems OrderItem[]
+
+  shippingAddress Json
+
+  paymentMethod String @default("Card")
+
+  paymentStatus OrderPaymentStatus @default(Pending)
+
+  orderStatus        OrderStatus          @default(Pending)
+  orderStatusHistory OrderStatusHistory[]
+
+  isCancelled Boolean @default(false)
+
+  totalAmount Float
+  shippingFee Float @default(0)
+
+  subtotalAmount Float   @default(0)
+  discountAmount Float   @default(0)
+  couponCode     String?
+
+  pointsRedeemed       Int   @default(0)
+  pointsDiscountAmount Float @default(0)
+  pointsEarned         Int   @default(0)
+
+  createdAt DateTime @default(now())
+
+  @@index([customer, createdAt])
+}
+
+model OrderItem {
+  id String @id @default(uuid()) @db.Uuid
+
+  orderId String @db.Uuid
+  order   Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  product String?  @db.Uuid
+  Product Product? @relation(fields: [product], references: [id], onDelete: SetNull)
+
+  name String
+  img  String
+
+  quantity        Int
+  priceAtPurchase Float
+
+  @@index([orderId])
+  @@index([product])
+}
+
+model OrderStatusHistory {
+  id String @id @default(uuid()) @db.Uuid
+
+  orderId String @db.Uuid
+  order   Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  status    OrderStatus
+  changedAt DateTime    @default(now())
+
+  @@index([orderId, changedAt])
+}

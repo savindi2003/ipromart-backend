@@ -1,0 +1,27 @@
+model CouponLink {
+  id String @id @default(uuid()) @db.Uuid
+
+  tokenHash  String  @unique
+  publicCode String? @unique
+
+  product String  @db.Uuid
+  Product Product @relation(fields: [product], references: [id], onDelete: Cascade)
+
+  couponId String @db.Uuid
+  Coupon   Coupon @relation(fields: [couponId], references: [id], onDelete: Cascade)
+
+  isActive Boolean   @default(true)
+  startsAt DateTime?
+  endsAt   DateTime?
+
+  campaign String?
+
+  maxRedemptions   Int?
+  perCustomerLimit Int?
+  redeemedCount    Int  @default(0)
+
+  createdAt DateTime @default(now())
+
+  @@index([product])
+  @@index([couponId])
+}

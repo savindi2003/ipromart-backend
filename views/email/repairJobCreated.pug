@@ -1,0 +1,90 @@
+extends baseEmail
+
+block content
+  // Preheader (hidden in most clients)
+  span.preheader Your repair job was created successfully – IProMart Repairs
+
+  // Logo
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-bottom:20px')
+    tr
+      td(align='center')
+        img(
+          src='https://res.cloudinary.com/dgmayiuly/image/upload/v1758758783/Untitled-design-61_vbede2.png',
+          alt='IProMart Logo',
+          width='120',
+          style='border-radius: 12px;'
+        )
+
+  // Title
+  h1(style='color:#2563eb;font-weight:600;')
+    | Hi #{firstName}, your repair job is created! 🛠️
+
+  // Intro
+  p(style='font-size:16px;color:#71717a;')
+    | Thanks for choosing 
+    span(style='color:#2563eb;font-weight:500;') IProMart Repairs
+    | . We’ve received your request and our technicians are getting it ready for diagnostics.
+
+  // Job Summary
+  h2(style='font-size:18px;color:#a1a1aa;margin-top:30px;') 🧾 Job Summary
+  p(style='font-size:15px;color:#a1a1aa;')
+    | Job ID: 
+    span(style='color:#2563eb;font-weight:500;') #{url.jobId}
+    br
+    | Created on: #{new Date(url.createdAt).toLocaleDateString()}
+
+  // Device Details
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-top:16px;margin-bottom:16px;font-size:14px;color:#a1a1aa;')
+    tbody
+      tr
+        td(style='padding:4px 0;') Brand:
+        td(style='padding:4px 0;text-align:right;') #{url.brand || '-'}
+      tr
+        td(style='padding:4px 0;') Model:
+        td(style='padding:4px 0;text-align:right;') #{url.model || '-'}
+      tr
+        td(style='padding:4px 0;') Device:
+        td(style='padding:4px 0;text-align:right;') #{url.device || '-'}
+      tr
+        td(style='padding:4px 0;') Serial:
+        td(style='padding:4px 0;text-align:right;') #{url.serialNumber || '-'}
+
+  if url.problemDescription
+    h2(style='font-size:18px;color:#a1a1aa;margin-top:10px;') 📝 Reported Issue
+    p(style='font-size:15px;color:#a1a1aa;') #{url.problemDescription}
+
+  // Amounts
+  - const amt = Number(url.amount || 0);
+  - const ship = Number(url.shippingFee || 0);
+  - const total = Number(url.totalAmount != null ? url.totalAmount : (amt + ship));
+
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-top:12px;margin-bottom:12px;font-size:14px;color:#a1a1aa;')
+    tbody
+      tr
+        td(style='padding:4px 0;') Base Amount
+        td(style='padding:4px 0;text-align:right;') Rs. #{amt.toFixed(2)}
+      if ship > 0
+        tr
+          td(style='padding:4px 0;') Shipping Fee
+          td(style='padding:4px 0;text-align:right;') Rs. #{ship.toFixed(2)}
+      tr
+        td(style='padding:8px 0;font-weight:600;color:#2563eb;') Total
+        td(style='padding:8px 0;text-align:right;font-weight:700;color:#2563eb;') Rs. #{total.toFixed(2)}
+
+  // CTA (optional, shown only if a link is provided)
+  if url.viewLink
+    table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-top:20px;margin-bottom:10px;')
+      tr
+        td(align='center')
+          a(
+            href=url.viewLink,
+            style='display:inline-block;padding:10px 16px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:10px;font-weight:600;'
+          ) View your job status
+
+  hr
+
+  // Footer note
+  p(style='font-size:13px;color:#71717a;')
+    | We’ll email you when the status changes (e.g., diagnostics complete, ready for pickup).
+    br
+    | – IProMart Repairs Team

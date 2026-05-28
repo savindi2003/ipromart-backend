@@ -1,0 +1,67 @@
+extends baseEmail
+
+block content
+  span.preheader Your order has been placed successfully – I Pro Mart
+
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-bottom: 20px')
+    tr
+      td(align='center')
+        img(
+          src='https://res.cloudinary.com/dgmayiuly/image/upload/v1758758783/Untitled-design-61_vbede2.png',
+          alt='I Pro Mart Logo',
+          width='120',
+          style='border-radius: 12px;'
+        )
+
+  h1(style='color: #2563eb; font-weight: 600;') Hi #{firstName}, your order is confirmed! 🎉
+
+  p(style='font-size: 16px; color: #71717a;')
+    | Thanks for shopping with 
+    span(style='color: #5e5e5eff; font-weight: 500;') I Pro Mart
+    |. We've received your order and are preparing it for delivery.
+
+  h2(style='font-size: 18px; color: #a1a1aa; margin-top: 30px;') 🧾 Order Summary
+
+  p(style='font-size: 15px; color: #a1a1aa;')
+    | Order ID: 
+    span(style='color: #2563eb; font-weight: 500;') #{url.orderId}
+    br
+    | Placed on: #{new Date(url.createdAt).toLocaleDateString()}
+
+  table(role='presentation', width='100%', cellpadding='0', cellspacing='0', style='margin-top: 16px; margin-bottom: 24px; font-size: 14px; color: #a1a1aa;')
+    thead
+      tr
+        th(align='left') Product
+        th(align='center') Qty
+        th(align='right') Price
+    tbody
+      each item in url.orderItems
+        tr
+          td #{item.product.name}
+          td(align='center') #{item.quantity}
+          td(align='right') Rs. #{item.priceAtPurchase.toFixed(2)}
+
+  h2(style='font-size: 18px; color: #a1a1aa;') 💳 Payment Info
+  p(style='font-size: 15px; color: #a1a1aa;')
+    | Method: #{url.paymentMethod}
+    br
+    | Status: #{url.paymentStatus}
+
+  h2(style='font-size: 18px; color: #a1a1aa; margin-top: 20px;') 🚚 Shipping Info
+  p(style='font-size: 15px; color: #a1a1aa;')
+    | #{url.shippingAddress.street}, #{url.shippingAddress.city}
+    br
+    | 📞 #{url.shippingAddress.mobileNumber}
+    br
+    | Paid Shipping Fee: Rs. #{url.shippingFee.toFixed(2)}
+
+  h2(style='font-size: 18px; color: #a1a1aa; margin-top: 20px;') 🧮 Total
+  p(style='font-size: 15px; color: #2563eb; font-weight: 600;')
+    | Rs. #{url.totalAmount.toFixed(2)}
+
+  hr
+
+  p(style='font-size: 13px; color: #71717a;')
+    | We'll email you updates as your order status changes.
+    br
+    | – I Pro Mart Team

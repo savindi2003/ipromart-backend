@@ -1,0 +1,50 @@
+model RepairRequest {
+  id String @id @default(uuid()) @db.Uuid
+
+  customer String   @db.Uuid
+  Customer Customer @relation(fields: [customer], references: [id], onDelete: Cascade)
+
+  brand              String
+  model              String
+  device             String
+  problemDescription String
+  serialNumber       String?
+
+  photos String[] @default([])
+
+  updatedAt DateTime @updatedAt
+
+  RepairJob RepairJob?
+}
+
+model RepairJob {
+  id String @id @default(uuid()) @db.Uuid
+
+  // same field name as Mongoose: `request`
+  request String        @unique @db.Uuid
+  Request RepairRequest @relation(fields: [request], references: [id], onDelete: Cascade)
+
+  // denormalized in Mongoose, keep it
+  customer String   @db.Uuid
+  Customer Customer @relation(fields: [customer], references: [id], onDelete: Cascade)
+
+  status RepairJobStatus @default(ACCEPTED)
+
+  paymentMethod RepairPaymentMethod @default(PAYHERE)
+  paymentStatus RepairPaymentStatus @default(PENDING)
+
+  amount      Float
+  shippingFee Float @default(0)
+  paidAmount  Float @default(0)
+
+  note        String?
+  completedAt DateTime?
+
+  // embedded object in Mongoose
+  shippingAddress Json
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([customer, createdAt])
+}

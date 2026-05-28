@@ -1,0 +1,473 @@
+[
+  {
+    "fullName": "Nadeesha Alwis",
+    "email": "nadeesha11@example.com",
+    "password": "passnadeesha1",
+    "passwordConfirm": "passnadeesha1",
+    "shippingAddresses": [
+      {
+        "street": "101 Blue Lane",
+        "city": "Colombo",
+        "mobileNumber": "0772345678",
+        "isDefault": true
+      },
+      {
+        "street": "44 Sunrise Avenue",
+        "city": "Gampaha",
+        "mobileNumber": "0713456789",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Vimukthi Bandara",
+    "email": "vimukthi12@example.com",
+    "password": "vimpass321",
+    "passwordConfirm": "vimpass321",
+    "shippingAddresses": [
+      {
+        "street": "22 Temple Road",
+        "city": "Kandy",
+        "mobileNumber": "0724567890",
+        "isDefault": true
+      },
+      {
+        "street": "67 Lake Side",
+        "city": "Kurunegala",
+        "mobileNumber": "0782345678",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Shanaya Maduranga",
+    "email": "shanaya13@example.com",
+    "password": "shana1234",
+
+    "passwordConfirm": "shana1234",
+    "shippingAddresses": [
+      {
+        "street": "12 Orchard Drive",
+        "city": "Matale",
+        "mobileNumber": "0701234567",
+        "isDefault": true
+      },
+      {
+        "street": "88 Kings Street",
+        "city": "Colombo",
+        "mobileNumber": "0717654321",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Kalana Ranasinghe",
+    "email": "kalana14@example.com",
+    "password": "kalanapass",
+    "passwordConfirm": "kalanapass",
+    "shippingAddresses": [
+      {
+        "street": "3 Paradise Road",
+        "city": "Galle",
+        "mobileNumber": "0729876543",
+        "isDefault": true
+      },
+      {
+        "street": "11 Garden City",
+        "city": "Beruwala",
+        "mobileNumber": "0767654321",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Sachini Dilrukshi",
+    "email": "sachini15@example.com",
+    "password": "sachi4567",
+    "passwordConfirm": "sachi4567",
+    "shippingAddresses": [
+      {
+        "street": "90 Gem Lane",
+        "city": "Ratnapura",
+        "mobileNumber": "0778765432",
+        "isDefault": true
+      },
+      {
+        "street": "15 Sunset View",
+        "city": "Kalutara",
+        "mobileNumber": "0715436789",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Pasindu Jayawardena",
+    "email": "pasindu16@example.com",
+    "password": "pasin123",
+    "passwordConfirm": "pasin123",
+    "shippingAddresses": [
+      {
+        "street": "65 Ocean Walk",
+        "city": "Negombo",
+        "mobileNumber": "0787654321",
+        "isDefault": true
+      },
+      {
+        "street": "8 Jungle Road",
+        "city": "Anuradhapura",
+        "mobileNumber": "0708765432",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Tharushi Pathirana",
+    "email": "tharushi17@example.com",
+    "password": "tharu1234",
+    "passwordConfirm": "tharu1234",
+    "shippingAddresses": [
+      {
+        "street": "50 Hill Side",
+        "city": "Hatton",
+        "mobileNumber": "0751234567",
+        "isDefault": true
+      },
+      {
+        "street": "22 River Front",
+        "city": "Nuwara Eliya",
+        "mobileNumber": "0721234567",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Isuru De Silva",
+    "email": "isuru18@example.com",
+    "password": "isuru@456",
+    "passwordConfirm": "isuru@456",
+    "shippingAddresses": [
+      {
+        "street": "100 Mahaweli Road",
+        "city": "Kegalle",
+        "mobileNumber": "0779999999",
+        "isDefault": true
+      },
+      {
+        "street": "12 Coconut Grove",
+        "city": "Negombo",
+        "mobileNumber": "0761111111",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Sandali Gunasekara",
+    "email": "sandali19@example.com",
+    "password": "sandali123",
+    "passwordConfirm": "sandali123",
+    "shippingAddresses": [
+      {
+        "street": "2 Lake House",
+        "city": "Colombo",
+        "mobileNumber": "0707654321",
+        "isDefault": true
+      },
+      {
+        "street": "19 Moon Lane",
+        "city": "Dehiwala",
+        "mobileNumber": "0711112222",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Kavishka Dissanayake",
+    "email": "kavishka20@example.com",
+    "password": "kavi8888",
+    "passwordConfirm": "kavi8888",
+    "shippingAddresses": [
+      {
+        "street": "9 Royal Street",
+        "city": "Kandy",
+        "mobileNumber": "0722223333",
+        "isDefault": true
+      },
+      {
+        "street": "76 New Town",
+        "city": "Kurunegala",
+        "mobileNumber": "0770001111",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Janith Amarasinghe",
+    "email": "janith21@example.com",
+    "password": "janith456",
+    "passwordConfirm": "janith456",
+    "shippingAddresses": [
+      {
+        "street": "33 Paradise Valley",
+        "city": "Puttalam",
+        "mobileNumber": "0780001234",
+        "isDefault": true
+      },
+      {
+        "street": "11 Mountain Path",
+        "city": "Ella",
+        "mobileNumber": "0704567890",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Menaka Wijesinghe",
+    "email": "menaka22@example.com",
+    "password": "menaka555",
+    "passwordConfirm": "menaka555",
+    "shippingAddresses": [
+      {
+        "street": "41 Waterfall Way",
+        "city": "Bandarawela",
+        "mobileNumber": "0712344321",
+        "isDefault": true
+      },
+      {
+        "street": "23 Whispering Pines",
+        "city": "Colombo",
+        "mobileNumber": "0774321234",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Nuwantha Herath",
+    "email": "nuwantha23@example.com",
+    "password": "herath999",
+    "passwordConfirm": "herath999",
+    "shippingAddresses": [
+      {
+        "street": "55 Lotus Lane",
+        "city": "Gampola",
+        "mobileNumber": "0751112223",
+        "isDefault": true
+      },
+      {
+        "street": "100 Sunset Circle",
+        "city": "Colombo",
+        "mobileNumber": "0721231234",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Dilani Samarasekara",
+    "email": "dilani24@example.com",
+    "password": "dilani321",
+    "passwordConfirm": "dilani321",
+    "shippingAddresses": [
+      {
+        "street": "1 Cinnamon Road",
+        "city": "Panadura",
+        "mobileNumber": "0709998887",
+        "isDefault": true
+      },
+      {
+        "street": "18 Coconut Beach",
+        "city": "Hikkaduwa",
+        "mobileNumber": "0765432109",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Sameera Lakshan",
+    "email": "sameera25@example.com",
+    "password": "sameera888",
+    "passwordConfirm": "sameera888",
+    "shippingAddresses": [
+      {
+        "street": "77 Green Garden",
+        "city": "Galle",
+        "mobileNumber": "0713213210",
+        "isDefault": true
+      },
+      {
+        "street": "3 Tea Estate",
+        "city": "Hatton",
+        "mobileNumber": "0757654321",
+        "isDefault": false
+      },
+      {
+        "street": "24 Urban Lane",
+        "city": "Matara",
+        "mobileNumber": "0782342345",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Nimal Perera",
+    "email": "nimal1@example.com",
+    "password": "11111111",
+    "passwordConfirm": "11111111",
+    "shippingAddresses": [
+      {
+        "street": "123 Main Street",
+        "city": "Colombo",
+        "mobileNumber": "0771234567",
+        "isDefault": true
+      }
+    ]
+  },
+  {
+    "fullName": "Sunethra Silva",
+    "email": "sunethra2@example.com",
+    "password": "11111111",
+    "passwordConfirm": "11111111",
+    "shippingAddresses": [
+      {
+        "street": "45 Lotus Avenue",
+        "city": "Kandy",
+        "mobileNumber": "0759876543",
+        "isDefault": true
+      },
+      {
+        "street": "99 Flower Road",
+        "city": "Matara",
+        "mobileNumber": "0784567890",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Asela Fernando",
+    "email": "asela3@example.com",
+    "password": "11111111",
+    "passwordConfirm": "11111111",
+    "shippingAddresses": [
+      {
+        "street": "20 Sea View",
+        "city": "Galle",
+        "mobileNumber": "0763456789",
+        "isDefault": true
+      }
+    ]
+  },
+  {
+    "fullName": "Kavindi Jayasuriya",
+    "email": "kavindi4@example.com",
+    "password": "11111111",
+    "passwordConfirm": "kavi7890",
+    "shippingAddresses": [
+      {
+        "street": "7 Temple Road",
+        "city": "Negambo",
+        "mobileNumber": "0718765432",
+        "isDefault": true
+      },
+      {
+        "street": "21 Green Lane",
+        "city": "Negombo",
+        "mobileNumber": "0723456789",
+        "isDefault": false
+      },
+      {
+        "street": "33 Sunset Blvd",
+        "city": "Colombo",
+        "mobileNumber": "0702345678",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Dineth Karunaratne",
+    "email": "dineth5@example.com",
+    "password": "11111111",
+    "passwordConfirm": "11111111",
+    "shippingAddresses": [
+      {
+        "street": "88 Hill Street",
+        "city": "Badulla",
+        "mobileNumber": "0781234567",
+        "isDefault": true
+      }
+    ]
+  },
+  {
+    "fullName": "Ruwani Senanayake",
+    "email": "ruwani6@example.com",
+    "password": "11111111",
+    "passwordConfirm": "11111111",
+    "shippingAddresses": [
+      {
+        "street": "56 Lake Drive",
+        "city": "Anuradhapura",
+        "mobileNumber": "0753456789",
+        "isDefault": true
+      }
+    ]
+  },
+  {
+    "fullName": "Ishan Madushanka",
+    "email": "ishan7@example.com",
+    "password": "11111111",
+    "passwordConfirm": "11111111",
+    "shippingAddresses": [
+      {
+        "street": "77 School Lane",
+        "city": "Trincomalee",
+        "mobileNumber": "0779876543",
+        "isDefault": true
+      }
+    ]
+  },
+  {
+    "fullName": "Thilini Rathnayake",
+    "email": "thilini8@example.com",
+    "password": "thili12345",
+    "passwordConfirm": "thili12345",
+    "shippingAddresses": [
+      {
+        "street": "10 Cinnamon Gardens",
+        "city": "Colombo",
+        "mobileNumber": "0712345678",
+        "isDefault": true
+      }
+    ]
+  },
+  {
+    "fullName": "Chamath Dias",
+    "email": "chamath9@example.com",
+    "password": "chamath321",
+    "passwordConfirm": "chamath321",
+    "shippingAddresses": [
+      {
+        "street": "6 Palm Grove",
+        "city": "Kalutara",
+        "mobileNumber": "0729876543",
+        "isDefault": true
+      },
+      {
+        "street": "34 Riverbank Rd",
+        "city": "Hambantota",
+        "mobileNumber": "0761234567",
+        "isDefault": false
+      }
+    ]
+  },
+  {
+    "fullName": "Harshani Weerasinghe",
+    "email": "harshani10@example.com",
+    "password": "harsha999",
+    "passwordConfirm": "harsha999",
+    "shippingAddresses": [
+      {
+        "street": "90 Forest Lane",
+        "city": "Polonnaruwa",
+        "mobileNumber": "0789876543",
+        "isDefault": true
+      }
+    ]
+  }
+]

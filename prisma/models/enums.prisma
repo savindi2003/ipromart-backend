@@ -1,0 +1,58 @@
+enum EmployeeRole {
+  employee
+  admin
+}
+
+enum OrderPaymentStatus {
+  Pending
+  Paid
+  Failed
+}
+
+enum OrderStatus {
+  Pending
+  Processing
+  Shipped
+  Delivered
+  Cancelled
+}
+
+enum RepairJobStatus {
+  ACCEPTED
+  IN_PROGRESS
+  ON_HOLD
+  READY_FOR_PICKUP
+  COMPLETED
+  CANCELLED
+}
+
+enum RepairPaymentMethod {
+  PAYHERE
+  CASH
+  BANK_TRANSFER
+}
+
+enum RepairPaymentStatus {
+  PENDING
+  PAID
+  FAILED
+}
+
+enum PendingOrderType {
+  cart
+  single
+}
+
+enum PointsTransactionType {
+  Earn
+  Redeem
+  ReverseEarn
+  ReverseRedeem
+  Expire
+}
+
+enum PointsTransactionStatus {
+  Pending
+  Active
+  Cancelled
+}

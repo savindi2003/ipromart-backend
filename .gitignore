@@ -1,0 +1,7 @@
+node_modules/
+*.env
+
+/generated/prisma
+prisma/seedPcBuilderProducts.js
+prisma/deletePcBuilderProducts.js
+prisma/cleanupPcBuilderTaxonomy.js

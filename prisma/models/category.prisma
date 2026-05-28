@@ -1,0 +1,10 @@
+model Category {
+  id            String        @id @default(uuid()) @db.Uuid
+  name          String
+  Subcategories Subcategory[]
+  // Denormalized: optional list of subcategory IDs (kept in sync by app logic)
+  subcategories String[]
+  products      Product[]
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+}
